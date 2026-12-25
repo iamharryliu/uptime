@@ -25,18 +25,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/staging-leetcode.vigilant-broccoli.app.ico",
     "slug": "staging-leetcode",
     "status": "down",
-    "uptime": "28.60%",
-    "uptimeDay": "28.60%",
-    "uptimeWeek": "28.60%",
-    "uptimeMonth": "28.60%",
-    "uptimeYear": "28.60%",
+    "uptime": "15.91%",
+    "uptimeDay": "15.91%",
+    "uptimeWeek": "15.91%",
+    "uptimeMonth": "15.91%",
+    "uptimeYear": "15.91%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-25": 1
+      "2026-12-25": 2
     }
   },
   {
@@ -1222,18 +1222,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/leetcode.vigilant-broccoli.app.ico",
     "slug": "production-leetcode",
     "status": "down",
-    "uptime": "26.19%",
-    "uptimeDay": "26.19%",
-    "uptimeWeek": "26.19%",
-    "uptimeMonth": "26.19%",
-    "uptimeYear": "26.19%",
+    "uptime": "16.14%",
+    "uptimeDay": "16.14%",
+    "uptimeWeek": "16.14%",
+    "uptimeMonth": "16.14%",
+    "uptimeYear": "16.14%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-25": 1
+      "2026-12-25": 2
     }
   },
   {
